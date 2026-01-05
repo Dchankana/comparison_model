@@ -1,0 +1,78 @@
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+comparison_env/
+comparison_env311/
+venv/
+env/
+ENV/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment variables
+.env
+.env.local
+
+# Logs
+*.log
+logs/
+
+# Large model files and artifacts (ML specific)
+*.pth
+*.pt
+*.onnx
+artifacts/models/*.pth
+artifacts/models/*.pt
+
+# Feature extractions and embeddings
+artifacts/features/*.npy
+artifacts/features/*.pkl
+artifacts/features/*.npz
+
+# Evaluation outputs
+artifacts/evaluation/
+*.csv
+*.json
+
+# Data files (keep dataset structure but ignore large files)
+dataset/clips/*/
+dataset/pairs/*/
+dataset/silences/
+dataset/voices/
+*.wav
+*.mp3
+*.flac
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# Package distribution
+build/
+dist/
+*.egg-info/
